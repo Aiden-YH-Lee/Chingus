@@ -1,0 +1,1277 @@
+[
+    {
+        "userID": "LWQMZK",
+        "firstName": "Zara",
+        "lastName": "Griffin.",
+        "email": "zara.griffin.@example.com",
+        "password": "NyCWHs9zmW",
+        "affiliation": "Scientist at the Lunar Research Institute",
+        "birthday": "1994-11-27",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#spacegeek",
+            "#MoonResearcherZara",
+            "#StellarScientistZara",
+            "#StargazingGoals",
+            "#LunarLifeBeginnings"
+        ]
+    },
+    {
+        "userID": "JHQTZB",
+        "firstName": "Julian",
+        "lastName": "Waller",
+        "email": "julian.waller@example.com",
+        "password": "3s5CxYI40i",
+        "affiliation": "University of Science and Technology",
+        "birthday": "1972-07-16",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#ScienceNerdJulian",
+            "#Check out Julian's hobbies!",
+            "#MeetJulianWaller",
+            "#LifeOfAnAcademic",
+            "#OlderButWiser"
+        ]
+    },
+    {
+        "userID": "ZQWRTY",
+        "firstName": "Xavier",
+        "lastName": "Silverman",
+        "email": "xavier.silverman@example.com",
+        "password": "DSYGsqzj8t",
+        "affiliation": "University of Technology and Innovation Club",
+        "birthday": "1955-11-09",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechNerdByDay",
+            "#TechieXavier",
+            "#InnovatorXavier",
+            "#TechieAtHeart",
+            "#TechieTendencies"
+        ]
+    },
+    {
+        "userID": "LQWMTR",
+        "firstName": "Xander",
+        "lastName": "Thornhill",
+        "email": "xander.thornhill@example.com",
+        "password": "cLQWz7i7kV",
+        "affiliation": "Freelance writer",
+        "birthday": "2002-09-24",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#WordsmithWarrior",
+            "#WordsmithLife",
+            "#WritingDreams",
+            "#booklover",
+            "#wordsmithlife"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Alexandra",
+        "lastName": "Thornbrook",
+        "email": "alexandra.thornbrook@example.com",
+        "password": "uVDNhNkkAu",
+        "affiliation": "University of Technology and Science Student Association",
+        "birthday": "1988-10-11",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#techsavvyAlex",
+            "#TechSavvyAlex",
+            "#HobbiesOfAnEngineeringStudent",
+            "#TechSavvyAlex",
+            "#TechEnthusiastAlex"
+        ]
+    },
+    {
+        "userID": "RXTZLQ",
+        "firstName": "Zephyr",
+        "lastName": "Givens",
+        "email": "zephyr.givens@example.com",
+        "password": "PFzakcvWdu",
+        "affiliation": "Member of the Galactic Explorer Society",
+        "birthday": "1962-09-18",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#SpaceExplorerLifestyle",
+            "#ExploringBeyondEarth",
+            "#SpaceExplorerPassion",
+            "#GalacticExplorerLife",
+            "#SpaceTravelerHobbies"
+        ]
+    },
+    {
+        "userID": "KJRWQX",
+        "firstName": "Xander",
+        "lastName": "Thornberry",
+        "email": "xander.thornberry@example.com",
+        "password": "71pkfbdne1",
+        "affiliation": "Member of the International Society of Engineers and Scientists",
+        "birthday": "1976-11-19",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#scienceislife",
+            "#EngineeringForLife",
+            "#engineeringlife",
+            "#TechieScholar",
+            "#EngineerLife"
+        ]
+    },
+    {
+        "userID": "KTCEDM",
+        "firstName": "Delilah",
+        "lastName": "Thornevale",
+        "email": "delilah.thornevale@example.com",
+        "password": "LUomuxIDJ4",
+        "affiliation": "International Association of Adventure Seekers",
+        "birthday": "1983-06-25",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#AdventureQueenDelilah",
+            "#AdventureSeekerDelilah",
+            "#SeekerLife",
+            "#AdventureSeekerDelilah",
+            "#Adventureislife"
+        ]
+    },
+    {
+        "userID": "XWYPFD",
+        "firstName": "Quentin",
+        "lastName": "Graves",
+        "email": "quentin.graves@example.com",
+        "password": "aIGxCJl3Am",
+        "affiliation": "Member of the Space Exploration Society",
+        "birthday": "1992-10-26",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#SpaceNerdQuentinGraves",
+            "#ExploreWithQuentin",
+            "#SpaceExplorerQuentinGraves",
+            "#SpaceEnthusiast",
+            "#spaceexplorationenthusiast"
+        ]
+    },
+    {
+        "userID": "XYGHLM",
+        "firstName": "Xander",
+        "lastName": "Whitaker",
+        "email": "xander.whitaker@example.com",
+        "password": "uHKtOGqMgH",
+        "affiliation": "University of Technology, XYGHLM Cybersecurity Research Institute",
+        "birthday": "1966-06-17",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#CybersecurityNerd",
+            "#cybersecurityPassion",
+            "#TechieTendencies",
+            "#CybersecurityNerd",
+            "#CyberSecurityNerd"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Dakota",
+        "lastName": "Johnson",
+        "email": "dakota.johnson@example.com",
+        "password": "ABUZ4LyWdT",
+        "affiliation": "Member of the Society for Creative Anachronism",
+        "birthday": "1960-11-05",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#MedievalLifeGoals",
+            "#medieval reenactment",
+            "#renaissancevibes",
+            "#renaissancewoman",
+            "#medievallover"
+        ]
+    },
+    {
+        "userID": "FQWJHD",
+        "firstName": "Samantha",
+        "lastName": "Anderson",
+        "email": "samantha.anderson@example.com",
+        "password": "rMtWVjdSgi",
+        "affiliation": "University of Technology and Innovation",
+        "birthday": "1954-11-06",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechieGirlSamantha",
+            "#ForeverYoungSamantha",
+            "#TechSavvySamantha",
+            "#NeverTooOld",
+            "#TechieAtHeart"
+        ]
+    },
+    {
+        "userID": "JDEHFG",
+        "firstName": "Kaiya",
+        "lastName": "Gallagher",
+        "email": "kaiya.gallagher@example.com",
+        "password": "t3ypdTdLZ8",
+        "affiliation": "Member of the Secret Society of Avocado Enthusiasts",
+        "birthday": "1970-06-27",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#AvocadoLoverBorn1970",
+            "#AvocadoQueen",
+            "#AvocadoLoverKaiya",
+            "#avocadolove",
+            "#AvocadoObsessed"
+        ]
+    },
+    {
+        "userID": "ATFKPL",
+        "firstName": "Xander",
+        "lastName": "O'Malley",
+        "email": "xander.o'malley@example.com",
+        "password": "2rDl5n0u3o",
+        "affiliation": "University of Science and Technology, Department of Advanced Technology and Future Knowledge.",
+        "birthday": "1998-09-22",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechEnthusiast",
+            "#TechieLife",
+            "#TechSavvyJunkie",
+            "#TechWizardZander",
+            "#TechNerdLife"
+        ]
+    },
+    {
+        "userID": "XYDKLF",
+        "firstName": "Xander",
+        "lastName": "Silverstone",
+        "email": "xander.silverstone@example.com",
+        "password": "Q05LQsGpyt",
+        "affiliation": "Association of Data Scientists and Machine Learning enthusiasts.",
+        "birthday": "1967-09-03",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#MachineLearningJunkie",
+            "#DataScienceJunkie",
+            "#MachineLearningEnthusiast",
+            "#DataSciencePassion",
+            "#DataScienceEnthusiast"
+        ]
+    },
+    {
+        "userID": "AKJFZP",
+        "firstName": "Xander",
+        "lastName": "Whitaker",
+        "email": "xander.whitaker@example.com",
+        "password": "WTDEhJOJW9",
+        "affiliation": "University of Quantum Physics",
+        "birthday": "2001-05-03",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#QuantumQuirks",
+            "#QuantumQuirks",
+            "#quantumphysicistbackyard EXTRA_LOW_KEYWORDS",
+            "#QuantumXan",
+            "#quantumphysicistlife"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": ": Phoenix",
+        "lastName": "Smith",
+        "email": ": phoenix.smith@example.com",
+        "password": "E7g0ROZLE0",
+        "affiliation": "University of Technology Data Science Club",
+        "birthday": "1998-10-17",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechNerdLife",
+            "#DataScienceNerd",
+            "#DataScienceLife",
+            "#DataScienceNerd",
+            "#DataScienceWarrior"
+        ]
+    },
+    {
+        "userID": "XWNFLT",
+        "firstName": "Oliver",
+        "lastName": "Fleischman",
+        "email": "oliver.fleischman@example.com",
+        "password": "X91vHRReWq",
+        "affiliation": "University of Technology, Sydney",
+        "birthday": "1990-07-23",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechieLife",
+            "#StartWithHeart",
+            "#TechNerdOliver #",
+            "#TechNerdVibes",
+            "#TechieLifestyle"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Alexis",
+        "lastName": "Smith",
+        "email": "alexis.smith@example.com",
+        "password": "wDYOKJmVnB",
+        "affiliation": "International Society of Typists and Keyboard Enthusiasts",
+        "birthday": "1956-11-09",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#KeyboardWarrior",
+            "#KeyboardQueen",
+            "#TypingTales",
+            "#TypistLife",
+            "#TypistLife"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Nicolette",
+        "lastName": "Smith.",
+        "email": "nicolette.smith.@example.com",
+        "password": "LMJd8bMGam",
+        "affiliation": "National Association of Virtual Reality Enthusiasts",
+        "birthday": "1958-11-17",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#VirtualRealityLover",
+            "#VirtualRealityIsLife",
+            "#vrlove",
+            "#VRenthusiastPassionate",
+            "#VRenthusiastPassion"
+        ]
+    },
+    {
+        "userID": "DJYKHN",
+        "firstName": "Cameron",
+        "lastName": "Sullivan",
+        "email": "cameron.sullivan@example.com",
+        "password": "9527RlihyG",
+        "affiliation": "Techno music enthusiast",
+        "birthday": "2004-04-12",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#musicislife",
+            "#musiclover",
+            "#MusicalTalents",
+            "#musicislife",
+            "#MusicIsLife"
+        ]
+    },
+    {
+        "userID": "JRXKWM",
+        "firstName": "Kendrick",
+        "lastName": "Thornwood",
+        "email": "kendrick.thornwood@example.com",
+        "password": "cXM08paNkT",
+        "affiliation": "University of Technology and Science (UTS)",
+        "birthday": "1972-03-07",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#ScienceNerd",
+            "#TechNerd",
+            "#TechieLife",
+            "#HobbyHaven",
+            "#LifelongLearner"
+        ]
+    },
+    {
+        "userID": "RTZQKP",
+        "firstName": "Xander",
+        "lastName": "Sullivan",
+        "email": "xander.sullivan@example.com",
+        "password": "eZif5tqo5t",
+        "affiliation": " Association of Data Scientists and Engineers",
+        "birthday": "1953-06-07",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#DataScienceLife",
+            "#DataScienceJunkie",
+            "#DataScienceNerd",
+            "#DataScientistLife",
+            "#DataScienceLover"
+        ]
+    },
+    {
+        "userID": "BQWHEX",
+        "firstName": "Genevieve",
+        "lastName": "Thornwood",
+        "email": "genevieve.thornwood@example.com",
+        "password": "RWwsUg2w0Z",
+        "affiliation": "University of Technology and Innovation Society",
+        "birthday": "1969-02-25",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechInnovationPassion",
+            "#TechSavvyTinkerbell",
+            "#TechGeekGenevieve",
+            "#TechieTorchbearer",
+            "#TechSavvyGenevieve"
+        ]
+    },
+    {
+        "userID": "HJKLMP",
+        "firstName": "Marissa",
+        "lastName": "Silverstone",
+        "email": "marissa.silverstone@example.com",
+        "password": "FEU1Ak9Q9Q",
+        "affiliation": "Researcher at a government laboratory",
+        "birthday": "1994-08-09",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#LabLife",
+            "#ScienceGuru",
+            "#LabLifePassion",
+            "#humanlikehashtags",
+            "#labratlife"
+        ]
+    },
+    {
+        "userID": "RQHFPE",
+        "firstName": "Aria",
+        "lastName": "Whitaker",
+        "email": "aria.whitaker@example.com",
+        "password": "kB5hvbZiF5",
+        "affiliation": "University of Technology and Innovation",
+        "birthday": "1967-11-08",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#AlwaysLearning",
+            "#TechAndInnovationEnthusiast",
+            "#LifeBeyondDegrees",
+            "#LifeLongLearnerAria",
+            "#TechieArtist"
+        ]
+    },
+    {
+        "userID": "JQWFHE",
+        "firstName": "Nikolai",
+        "lastName": "Winchester",
+        "email": "nikolai.winchester@example.com",
+        "password": "nRd4egTCy7",
+        "affiliation": "University of Technological Sciences",
+        "birthday": "1963-11-24",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#SmartandSocial",
+            "#TechGeekNikolai",
+            "#hobbiesonfleek",
+            "#TechNerdLife",
+            "#TechGeekLife"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Natalia",
+        "lastName": "Smith",
+        "email": "natalia.smith@example.com",
+        "password": "9hxPEMP2iS",
+        "affiliation": "University of Technology and Innovation",
+        "birthday": "2003-05-07",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechieAndProud",
+            "#techlover",
+            "#TechNerdNat",
+            "#TechSavvyNat",
+            "#TechieGirl"
+        ]
+    },
+    {
+        "userID": "XYWZRT",
+        "firstName": "Maddox",
+        "lastName": "Carmichael",
+        "email": "maddox.carmichael@example.com",
+        "password": "qmbSdhXaeO",
+        "affiliation": "Research Institute for Advanced Technology",
+        "birthday": "1993-06-26",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechieHobbies",
+            "#TechEnthusiast",
+            "#TechieLife",
+            "#TechNerdMaddox",
+            "#TechGeniusMaddox"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Xander",
+        "lastName": "McMillan",
+        "email": "xander.mcmillan@example.com",
+        "password": "1zxC0CFXav",
+        "affiliation": " for user ID QWERTY: Institute of Advanced Technology",
+        "birthday": "2000-02-12",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechSavvy",
+            "#TechSavvyXander",
+            "#TechSavvyXander",
+            "#TechSavvyXander",
+            "#TechEnthusiast"
+        ]
+    },
+    {
+        "userID": "LMRXJK",
+        "firstName": "Nathaniel",
+        "lastName": "Thornwood",
+        "email": "nathaniel.thornwood@example.com",
+        "password": "PTSQI10ukD",
+        "affiliation": "University of Technology and Innovation",
+        "birthday": "2002-01-16",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#StudentProfile",
+            "#MusicLover",
+            "#futureengineer",
+            "#collegestudentlife",
+            "#YoungProfessional"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Aria",
+        "lastName": "Johnson",
+        "email": "aria.johnson@example.com",
+        "password": "R3VRzaPEXF",
+        "affiliation": "International Space Agency Researcher",
+        "birthday": "1995-09-11",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#AstronomyAdventures",
+            "#spaceexplorationpassion",
+            "#SpaceLoverAria",
+            "#SpaceNerd",
+            "#GalacticExplorer"
+        ]
+    },
+    {
+        "userID": "XWKJLP",
+        "firstName": "Julian",
+        "lastName": "Thornwood.",
+        "email": "julian.thornwood.@example.com",
+        "password": "yskBzFHFap",
+        "affiliation": "Research Scientist at a leading technology company",
+        "birthday": "1966-09-25",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechieAtHeart",
+            "#TechSavvyScientist",
+            "#techtinkerer",
+            "#TechieLife",
+            "#TechResearcherLife"
+        ]
+    },
+    {
+        "userID": "qwerty",
+        "firstName": "Natalie",
+        "lastName": "Smith",
+        "email": "natalie.smith@example.com",
+        "password": "jCAfjd4l3l",
+        "affiliation": "University of Technology, Team Robotics",
+        "birthday": "1995-12-06",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TeamRoboticsPassion",
+            "#RoboTechNatalieSmithHobbies",
+            "#RobotLoverNatalie",
+            "#roboticsNatalie",
+            "#RobotLove"
+        ]
+    },
+    {
+        "userID": "XWPDMF",
+        "firstName": "Evangeline",
+        "lastName": "Thornwood",
+        "email": "evangeline.thornwood@example.com",
+        "password": "DPs3nmpaC3",
+        "affiliation": "University of Technology and Innovation Research Center",
+        "birthday": "1964-11-19",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechResearchEva",
+            "#ResearcherEvangeline",
+            "#researcherhobbies",
+            "#TechSavvyEvie",
+            "#TechInnovatorLife"
+        ]
+    },
+    {
+        "userID": "XNRJZD",
+        "firstName": "Maverick",
+        "lastName": "Thornfield",
+        "email": "maverick.thornfield@example.com",
+        "password": "lWCtlnIV8j",
+        "affiliation": "University of Technology and Science",
+        "birthday": "1952-03-28",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#ThrowbackHobbies",
+            "#ForeverYoungMaverick",
+            "#OldSoulButYoungAtHeart",
+            "#sciencegeek",
+            "#hobbiesandinterests"
+        ]
+    },
+    {
+        "userID": "JKFTLR",
+        "firstName": "Samantha",
+        "lastName": "Whitaker",
+        "email": "samantha.whitaker@example.com",
+        "password": "cmMQzF0OwT",
+        "affiliation": "JKFTLR is affiliated with the International Society of Space Explorers.",
+        "birthday": "1980-08-18",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#ExploringTheStars",
+            "#SpaceExplorationJourney",
+            "#SpaceExplorerSam",
+            "#spacecadetlife",
+            "#SpaceExplorationJunkie"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Mila",
+        "lastName": "Whitaker",
+        "email": "mila.whitaker@example.com",
+        "password": "XuG5NWBuLU",
+        "affiliation": "University of Technology and Innovation",
+        "birthday": "1955-09-25",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechSavvyLady",
+            "#techyforlife",
+            "#SilverFox",
+            "#TechieGrandma",
+            "#TechieTurnedSenior"
+        ]
+    },
+    {
+        "userID": "QPXJBA",
+        "firstName": "Quinlan",
+        "lastName": "Thornbury",
+        "email": "quinlan.thornbury@example.com",
+        "password": "3PUAR7c2Y1",
+        "affiliation": "University of Tech Haven",
+        "birthday": "1990-03-21",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechHavenQuinlan",
+            "#computersciencepassion",
+            "#TechHavenGrad",
+            "#TechHavenGrad",
+            "#TechHavenGrad3091"
+        ]
+    },
+    {
+        "userID": "FTQGHE",
+        "firstName": "Quincy",
+        "lastName": "Thornhill",
+        "email": "quincy.thornhill@example.com",
+        "password": "UpLJC7GqDH",
+        "affiliation": ": University of Technology and Engineering Society",
+        "birthday": "1954-06-04",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#EngineeringEvolutionaries",
+            "#techsavvyQPushButton",
+            "#TechNerdLife",
+            "#TechieLife",
+            "#TechEnthusiast"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Nico.",
+        "lastName": "Johnson",
+        "email": "nico..johnson@example.com",
+        "password": "42gyZpXX5H",
+        "affiliation": "Member of the Galactic Alliance",
+        "birthday": "1995-03-05",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#spaceexplorer",
+            "#AlienLifePassions",
+            "#SpaceExplorerNico",
+            "#spaceexplorationenthusiast",
+            "#JoinTheGalacticAlliance"
+        ]
+    },
+    {
+        "userID": "KFPDQX",
+        "firstName": "Quentin",
+        "lastName": "Thornburg",
+        "email": "quentin.thornburg@example.com",
+        "password": "mWoFqHcVuF",
+        "affiliation": "University of Technology and Design",
+        "birthday": "1954-12-24",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#techsavvyprofessor",
+            "#TechieTurnedHobbyist",
+            "#keyboardwarrior",
+            "#designerlife",
+            "#TechieSeeksHobbies"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Lexi",
+        "lastName": "Griffin",
+        "email": "lexi.griffin@example.com",
+        "password": "gy5vF03WWw",
+        "affiliation": "Member of the Space Exploration Society",
+        "birthday": "1958-10-21",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#ExploreTheStars",
+            "#SpaceExplorerLexi",
+            "#SpaceExplorerLexi",
+            "#spacegal",
+            "#explorerlexi"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Maximus",
+        "lastName": "Smith",
+        "email": "maximus.smith@example.com",
+        "password": "l2WDCBfWtf",
+        "affiliation": ": University of Technology and Science",
+        "birthday": "1963-02-02",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechieDad",
+            "#TechieAndAthlete",
+            "#hobbiesinqury",
+            "#TechSavvyMaximus",
+            "#TechieDad"
+        ]
+    },
+    {
+        "userID": "HQTJLV",
+        "firstName": "Quentin",
+        "lastName": "Pendleton",
+        "email": "quentin.pendleton@example.com",
+        "password": "X0ACAdGrPU",
+        "affiliation": "University of Science and Technology",
+        "birthday": "1979-02-16",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechGeekPassions",
+            "#scienceandtechlover",
+            "#exploringpassions",
+            "#HobbiesAndInterests",
+            "#nerdathlete"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Leila",
+        "lastName": "Smith",
+        "email": "leila.smith@example.com",
+        "password": "6tu8IdlEBm",
+        "affiliation": "Global Network Technologies Association",
+        "birthday": "1982-10-10",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#techlover",
+            "#TechSavvyLeila.",
+            "#TechieGirl",
+            "#TechForLife",
+            "#techlover"
+        ]
+    },
+    {
+        "userID": "XJLRQT",
+        "firstName": "Ryker",
+        "lastName": "Whitmore",
+        "email": "ryker.whitmore@example.com",
+        "password": "cIemxTjGIL",
+        "affiliation": "University of Technology and Innovation Research Center",
+        "birthday": "1955-09-03",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#technologyenthusiast",
+            "#InnovatorLife",
+            "#TechieAtHeart",
+            "#TechieAtHeart",
+            "#TechNerdRyker"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Xander",
+        "lastName": "Smith",
+        "email": "xander.smith@example.com",
+        "password": "KbGuJAmVWu",
+        "affiliation": "Member of the Space Exploration Society",
+        "birthday": "1953-06-17",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#SpaceExplorerXander",
+            "#explorerXander",
+            "#ExplorerLife",
+            "#StarryEyedSmith",
+            "#ExploringTheCosmos"
+        ]
+    },
+    {
+        "userID": "XYWHZB",
+        "firstName": "Zander",
+        "lastName": "Brickstone",
+        "email": "zander.brickstone@example.com",
+        "password": "OOwxUpt0pG",
+        "affiliation": "Member of the Galactic Explorer Society",
+        "birthday": "1994-01-01",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#explorerlife",
+            "#exploringtheunknown",
+            "#SpaceExplorerPassions",
+            "#SpaceNerdBob",
+            "#SpaceExplorerZander"
+        ]
+    },
+    {
+        "userID": "QPCXJA",
+        "firstName": "Quinn",
+        "lastName": "Thornwood",
+        "email": "quinn.thornwood@example.com",
+        "password": "21nhpX0Vz5",
+        "affiliation": "University of Technology, Sydney",
+        "birthday": "1967-06-27",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechSavvyQuinn",
+            "#QuinnThornwoodProfile",
+            "#TechieAtHeart",
+            "#TechieTurnedHistorian",
+            "#LifeAtUTS"
+        ]
+    },
+    {
+        "userID": "RPXZQC",
+        "firstName": "Zander",
+        "lastName": "Thornberry",
+        "email": "zander.thornberry@example.com",
+        "password": "bnAXIBeDpZ",
+        "affiliation": "Institute of Advanced Technology and Innovation.",
+        "birthday": "1974-12-04",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechNerdZander",
+            "#techwizardZander",
+            "#TechSavvyZander",
+            "#TechEnthusiast",
+            "#TechSavvyZander"
+        ]
+    },
+    {
+        "userID": "JFQHBE",
+        "firstName": "Xander",
+        "lastName": "Fitzgerald",
+        "email": "xander.fitzgerald@example.com",
+        "password": "pfRTpkgHhw",
+        "affiliation": "University of Science and Technology",
+        "birthday": "1978-10-23",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#ScienceGeekLife",
+            "#sciencegradlife",
+            "#ScienceAndTechGuy",
+            "#TechieHobbies",
+            "#CoffeeLover"
+        ]
+    },
+    {
+        "userID": "KJDSFG",
+        "firstName": "Serenity.",
+        "lastName": "Silverwood",
+        "email": "serenity..silverwood@example.com",
+        "password": "5ZkVsTOwSl",
+        "affiliation": "Research Assistant at the University of Science and Technology",
+        "birthday": "1957-02-04",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#PeacefulVibes",
+            "#ZenVibes",
+            "#FindingPeace",
+            "#findingpeace",
+            "#PeacefulVibes"
+        ]
+    },
+    {
+        "userID": "KAFJTR",
+        "firstName": "Quentin",
+        "lastName": "Thornwood",
+        "email": "quentin.thornwood@example.com",
+        "password": "aJ6EddKNub",
+        "affiliation": "research scientist at a leading technology company",
+        "birthday": "1962-01-27",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#MyHobbiesAreMyLife",
+            "#TechieResearcher",
+            "#sciencegeek",
+            "#ScientistLife",
+            "#TechGeniusHobbies"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Maverick",
+        "lastName": "Thompson",
+        "email": "maverick.thompson@example.com",
+        "password": "0kulEQpw47",
+        "affiliation": "University of Science and Technology",
+        "birthday": "1985-05-24",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechieForLife",
+            "#SciTechMaverick",
+            "#ScienceAndTechLovin",
+            "#nerdycoder",
+            "#ExploringPassions"
+        ]
+    },
+    {
+        "userID": "FTYDZP",
+        "firstName": "Zara",
+        "lastName": "Sullivan",
+        "email": "zara.sullivan@example.com",
+        "password": "P6ncaDHylm",
+        "affiliation": "University of Science and Technology",
+        "birthday": "1972-06-27",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#SciTechNerdZara",
+            "#BiologyNerd",
+            "#EducationMatters",
+            "#scienceandtechpassion",
+            "#sciencequeen"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Elena",
+        "lastName": "Thompson",
+        "email": "elena.thompson@example.com",
+        "password": "JKbzJIoq00",
+        "affiliation": "University of Technology and Science",
+        "birthday": "1953-03-25",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#ForeverYoungAtHeart",
+            "#ForeverYoungAtHeart",
+            "#TechieElena",
+            "#TechieGrandma",
+            "#TechieAtHeart"
+        ]
+    },
+    {
+        "userID": "XYRGHW",
+        "firstName": "Xander",
+        "lastName": "Thornwood",
+        "email": "xander.thornwood@example.com",
+        "password": "zTM44P3ISx",
+        "affiliation": "Independent Researcher",
+        "birthday": "1961-08-17",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#XandersHobbies",
+            "#ResearcherLife",
+            "#BornToExplore",
+            "#SeniorResearcherLife",
+            "#scienceiscool"
+        ]
+    },
+    {
+        "userID": "JKQTZY",
+        "firstName": "Zara",
+        "lastName": "Sylvan",
+        "email": "zara.sylvan@example.com",
+        "password": "LhqXAYNyla",
+        "affiliation": "JKQTZY is a member of the Galactic Explorer Society.",
+        "birthday": "1989-07-20",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#GalacticExplorerSocietyBorn9720",
+            "#GalacticExplorerSocietyMember",
+            "#ExplorerGoals",
+            "#explorerlife",
+            "#SpaceTravelerZara"
+        ]
+    },
+    {
+        "userID": "JXWPTK",
+        "firstName": "Tyler",
+        "lastName": "Thornwood",
+        "email": "tyler.thornwood@example.com",
+        "password": "m5qMQbohC5",
+        "affiliation": "University of Technology and Science",
+        "birthday": "1981-05-25",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechNerdTyler",
+            "#TechNerdTyler",
+            "#TechGeekTyler",
+            "#ModernManProfiles",
+            "#TechNerdTyler"
+        ]
+    },
+    {
+        "userID": "KJXWEQ",
+        "firstName": "Xander",
+        "lastName": "Thornhill",
+        "email": "xander.thornhill@example.com",
+        "password": "lDF6DLNIK9",
+        "affiliation": "National Space Agency",
+        "birthday": "1978-11-26",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#SpaceNerdZander",
+            "#AstronautAdventures",
+            "#SpaceManiac",
+            "#SpaceLoverXander",
+            "#spaceexploration"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Xander",
+        "lastName": "Smith",
+        "email": "xander.smith@example.com",
+        "password": "efky7QCEDD",
+        "affiliation": "University of Technology, Robotics Department.",
+        "birthday": "1987-05-19",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#RoboticsNerd",
+            "#RoboticsWizard",
+            "#robotlover",
+            "#RobotLove",
+            "#RoboticsNerd"
+        ]
+    },
+    {
+        "userID": "KQWPLY",
+        "firstName": "Natalia",
+        "lastName": "Thornburg.",
+        "email": "natalia.thornburg.@example.com",
+        "password": "vuDTGhzGbC",
+        "affiliation": "Marketing Manager at a tech startup",
+        "birthday": "2002-12-21",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechStartupLife",
+            "#DigitalDreamer",
+            "#TechSavvyNatalia",
+            "#entrepreneurialspirit",
+            "#TechLoverNatalia"
+        ]
+    },
+    {
+        "userID": "JQWTHX",
+        "firstName": "Quentin",
+        "lastName": ": Montgomery",
+        "email": "quentin.: montgomery@example.com",
+        "password": "BdISadO9h4",
+        "affiliation": "University of Technology and Design",
+        "birthday": "1979-09-24",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#designlife",
+            "#TechAndDesignLife",
+            "#TechieProfessorQ",
+            "#TechieProfessionButAlsoPassionateHobbies",
+            "#TechieLife"
+        ]
+    },
+    {
+        "userID": "XYQPLM",
+        "firstName": "Kaiya",
+        "lastName": "Thornbridge",
+        "email": "kaiya.thornbridge@example.com",
+        "password": "fhMbdUZy3R",
+        "affiliation": "International Society of Quantum Physics and Laser Mechanics",
+        "birthday": "1997-08-15",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#QuantumPhysicsNerd",
+            "#QuantumLaserGal",
+            "#QuantumLife",
+            "#QuantumQueen",
+            "#QuantumQueen"
+        ]
+    },
+    {
+        "userID": "HJQXZD",
+        "firstName": "Xander",
+        "lastName": "Sullivan",
+        "email": "xander.sullivan@example.com",
+        "password": "flMu1aX6YY",
+        "affiliation": "University of Quantum Physics",
+        "birthday": "1962-05-03",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#QuantumQuirks",
+            "#QuantumLife",
+            "#QuantumPhysicsNerd",
+            "#quantumphysicistlife",
+            "#EinsteinWannabe"
+        ]
+    },
+    {
+        "userID": "QWERTY",
+        "firstName": "Alicia",
+        "lastName": "Smith",
+        "email": "alicia.smith@example.com",
+        "password": "me8TopUlf9",
+        "affiliation": "University of Science and Technology.",
+        "birthday": "2005-10-10",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#CollegeLife",
+            "#TechNerdAlicia",
+            "#musiclover",
+            "#AdventuresOfAlicia",
+            "#LifeOfAlicia"
+        ]
+    },
+    {
+        "userID": "XYGHYT",
+        "firstName": "Zara",
+        "lastName": "Skywalker",
+        "email": "zara.skywalker@example.com",
+        "password": "nJeiibtHpD",
+        "affiliation": "Research Scientist at XYZ Laboratories",
+        "birthday": "1983-01-14",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#LabLifeRequirements",
+            "#nerdycientist",
+            "#ScienceNerdZara",
+            "#ScienceNerdLife",
+            "#sciencegeek"
+        ]
+    },
+    {
+        "userID": "KJZXHW",
+        "firstName": "Xavier",
+        "lastName": "Whitaker",
+        "email": "xavier.whitaker@example.com",
+        "password": "4VK6lG7o1K",
+        "affiliation": "Member of the International Society of Dolphin Conservation (ISDC)",
+        "birthday": "1989-06-13",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#dolphindude",
+            "#SaveTheDolphins",
+            "#dolphinlover",
+            "#DolphinLover",
+            "#BornToSwim"
+        ]
+    },
+    {
+        "userID": "XDFQHG",
+        "firstName": "Natalia",
+        "lastName": "Thornberry",
+        "email": "natalia.thornberry@example.com",
+        "password": "di83Aab0s3",
+        "affiliation": "Global Technology Solutions Group",
+        "birthday": "1992-09-09",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#techlover",
+            "#TechSavvyEmployee",
+            "#TechSavvyNatalia",
+            "#TechieTalesByNatalia",
+            "#TechyButTrendy"
+        ]
+    },
+    {
+        "userID": "XYRGHQ",
+        "firstName": "Quentin",
+        "lastName": "Whitaker",
+        "email": "quentin.whitaker@example.com",
+        "password": "DZFcBEuESa",
+        "affiliation": "Member of the Galactic Alliance",
+        "birthday": "1990-12-26",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#spacecadetgear",
+            "#spaceexplorationlad",
+            "#SpaceNerdQuentin",
+            "#SpaceAdventuresByQuentin",
+            "#InterstellarHobbies"
+        ]
+    },
+    {
+        "userID": "XYFDKP",
+        "firstName": "Jayden",
+        "lastName": "Quilliams",
+        "email": "jayden.quilliams@example.com",
+        "password": "CekYgrKvci",
+        "affiliation": "National Institute of Technology Student Association",
+        "birthday": "1982-09-26",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechieForLife",
+            "#TechieHobbies",
+            "#TechNerdJayden",
+            "#TechieLife",
+            "#MeetJaydenQuilliams"
+        ]
+    },
+    {
+        "userID": "qwerty",
+        "firstName": "Sasha",
+        "lastName": "Smith",
+        "email": "sasha.smith@example.com",
+        "password": "WKEZzrwMzR",
+        "affiliation": "University of Technology, Department of Computer Science",
+        "birthday": "1970-12-25",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#TechSavvySasha",
+            "#TechSavvySasha",
+            "#TechyChristmasBaby",
+            "#TechieLife",
+            "#TechSavvySasha"
+        ]
+    },
+    {
+        "userID": "JKPFMC",
+        "firstName": "Maribel",
+        "lastName": "Sullivan",
+        "email": "maribel.sullivan@example.com",
+        "password": "L1WXIefMNz",
+        "affiliation": "University of Science and Technology",
+        "birthday": "1965-02-17",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#HobbiesAndInterests",
+            "#scienceiscool",
+            "#ForeverYoungAtHeart",
+            "#hobbyist",
+            "#WomanOfScience"
+        ]
+    },
+    {
+        "userID": "XWQPLI",
+        "firstName": "Nolan",
+        "lastName": "Berkowitz",
+        "email": "nolan.berkowitz@example.com",
+        "password": "GJ7RLUQXbz",
+        "affiliation": "University of Quantum Physics and Laser Instrumentation (UQPLI)",
+        "birthday": "1966-06-05",
+        "profilePhoto": "autogenerate_data/profile.jpg",
+        "hashtags": [
+            "#physicslover",
+            "#sciencegeek",
+            "#quantumphysicistlife",
+            "#quantumnerd",
+            "#madscientistmind"
+        ]
+    }
+]
